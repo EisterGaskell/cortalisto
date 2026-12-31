@@ -1,0 +1,38 @@
+equipo,version,tipo_de_video,duracion_s,exportar_s,cuadros,cuadros_por_s,veces_lo_que_dura,peso_mb,notas
+PC Ryzen 7 5700G,V12,Relato con todo encendido,600.0,572.5,18001,31.4,0.95,682,
+PC Ryzen 7 5700G,V13,Relato con todo encendido,600.1,251.7,18003,71.5,0.42,626,30/12/2026
+PC Ryzen 7 5700G,V13 (31/12),Relato con todo encendido,600.1,216,18003,83.3,0.36,627,editor completo
+PC Ryzen 7 5700G,V12,Relato con persona,364.4,293.3,10930,37.3,0.80,488,
+PC Ryzen 7 5700G,V13,Relato con persona,364.4,129.1,10931,84.7,0.35,403,30/12/2026
+PC Ryzen 7 5700G,V13 (31/12),Relato con persona,364.4,113,10931,96.7,0.31,403,editor completo
+PC Ryzen 7 5700G,V12,Voz e imagenes,741.3,501.5,22238,44.3,0.68,733,
+PC Ryzen 7 5700G,V13,Voz e imagenes,741.3,214.2,22238,103.8,0.29,611,30/12/2026
+PC Ryzen 7 5700G,V12,Solo cortado con subtitulos,345.4,137.3,10361,75.5,0.40,551,
+PC Ryzen 7 5700G,V13 (31/12),Solo cortado con subtitulos,345.4,109.0,10361,95.1,0.32,552,motor sin contar el editor
+PC Ryzen 7 5700G,V12,Noticia dibujada solo voz,81,98,,,1.21,,tiempo redondeado
+PC Ryzen 7 5700G,V13,Noticia dibujada solo voz,81,38,,64,0.47,,36 a 38 s; cuadros por s aproximado
+PC Ryzen 7 5700G,V13 (31/12),Noticia dibujada con camara,81.1,41,2434,59.4,0.51,50,editor completo
+PC Ryzen 7 5700G,V12,Noticia de plantillas solo voz,62.0,66.6,1861,27.9,1.07,32,
+PC Ryzen 7 5700G,V13,Noticia de plantillas solo voz,62.0,62.8,1861,29.6,1.01,30,30/12/2026
+PC Ryzen 7 5700G,V13 (30/12),Solo cortado con todo encima,580,387,,45,0.67,,duracion redondeada; PC en parte ocupada
+PC Ryzen 7 5700G,V13 (31/12),Solo cortado con todo encima,580,280,,62,0.48,752,duracion redondeada
+PC Ryzen 7 5700G,V13 (30/12),Solo cortado con video detras,290,191,,46,0.66,,duracion redondeada; PC en parte ocupada
+PC Ryzen 7 5700G,V13 (31/12),Solo cortado con video detras,290,142,,61,0.49,819,duracion redondeada
+PC Ryzen 7 5700G,V13 (30/12),Solo cortado con fotos detras,290,152,,57,0.52,,duracion redondeada; PC en parte ocupada
+PC Ryzen 7 5700G,V13 (31/12),Solo cortado con fotos detras,290,103,,84,0.36,685,duracion redondeada
+PC Ryzen 7 5700G,V13 (30/12),Solo cortado con imagenes,290,128,,68,0.44,,duracion redondeada
+PC Ryzen 7 5700G,V13 (31/12),Solo cortado con imagenes,290,107,,81,0.37,424,duracion redondeada
+Poco F7 Pro,Chrome,Relato con persona,505,692,,22,1.37,608,duracion redondeada
+Poco F7 Pro,App Rust primera,Relato con persona,505,169,,90,0.33,643,duracion redondeada
+Poco F7 Pro,App Rust dos compresores,Relato con persona,505,112,,135,0.22,,empezando a 43 C
+Poco F7 Pro,App Rust dos compresores,Relato con persona,505,90,,168,0.18,,empezando a 38 C
+Poco F7 Pro,App Rust 0.9,Noticia dibujada,84,61,,41,0.73,,duracion redondeada
+PC Ryzen 7 5700G,V13 (31/12),Relato con persona,364.4,110.9,10931,98.6,0.30,403,mismo video en los dos equipos
+Poco F7 Pro,App Rust 0.10,Relato con persona,364.4,43,10931,254.2,0.12,400,mismo video en los dos equipos; otra vuelta 48 s
+PC Ryzen 7 5700G,V13 (31/12),Noticia dibujada con camara,81.1,40.8,2434,59.7,0.50,50,mismo video en los dos equipos
+Poco F7 Pro,App Rust 0.10,Noticia dibujada con camara,81.1,39,2434,62.4,0.48,57,mismo video en los dos equipos
+PC Ryzen 7 5700G,V13 (31/12),Noticia de plantillas con camara,62.0,57,1861,32.6,0.92,63,mismo video en los dos equipos; antes de la mejora
+Poco F7 Pro,App Rust 0.10,Noticia de plantillas con camara,62.0,90,1861,20.7,1.45,53,mismo video en los dos equipos; antes de la mejora
+PC Ryzen 7 5700G,V13 (31/12) plantillas en capas,Noticia de plantillas con camara,62.0,41,1861,45.4,0.66,63,despues de la mejora
+PC Ryzen 7 5700G,V13 (31/12) plantillas en capas,Noticia de plantillas solo voz,62.0,39,1861,47.7,0.63,31,despues de la mejora
+Poco F7 Pro,App Rust 0.11,Noticia de plantillas con camara,62.0,41,1861,45.4,0.66,53,despues de la mejora; otra vuelta 44 s
