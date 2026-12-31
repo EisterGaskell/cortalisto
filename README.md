@@ -8,6 +8,12 @@
 
 *Three pieces of video made with the editor.*
 
+**This is the whole editor** (the app is in Spanish):
+
+![The whole editor: video, cuts, tools and timeline](img/editor_completo.jpg)
+
+*At the top, the buttons to import, clean the audio, find clips and make news videos or stories. On the left, the video. In the center, the list of cuts. On the right, the tools and Export. At the bottom, the timeline with the images and the voice.*
+
 > **Closed beta.** For now, Cortalisto is used only by **Eister**, who created it, for making videos. You can't download or buy it yet. **The app is coming soon, with more features.**
 >
 > Website (in Spanish): **[cortalisto.blogspot.com](https://cortalisto.blogspot.com/)**
@@ -391,7 +397,9 @@ There are 3 automatic settings (color, lighting and sharpness) and 6 manual ones
 
 A light touch is enough for most takes. Turning everything up to the maximum usually looks too strong.
 
-This is the tool (in Spanish, like the whole app): each slider raises or lowers the intensity of one setting, and the arrow beside it resets it.
+![The whole editor with the color window open](img/editor_completo_colores.jpg)
+
+The window up close (in Spanish, like the whole app): each slider raises or lowers the intensity of one setting, and the arrow beside it resets it.
 
 <img src="img/editor_colores.jpg" width="380" alt="Color window, with an intensity slider for each setting">
 

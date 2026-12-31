@@ -8,6 +8,12 @@
 
 *Tres trozos de video hechos con el editor.*
 
+**Así se ve el editor completo:**
+
+![El editor completo: video, cortes, herramientas y línea de tiempo](img/editor_completo.jpg)
+
+*Arriba, los botones para importar, limpiar el audio, buscar clips y hacer noticias o relatos. A la izquierda, el video. En el centro, la lista de cortes. A la derecha, las herramientas y Exportar. Abajo, la línea de tiempo con las imágenes y la voz.*
+
 > **Beta cerrada.** Por ahora Cortalisto solo lo usa **Eister**, que lo creó, para hacer sus propios videos. Todavía no se puede descargar ni comprar. **Próximamente saldrá la aplicación, con más funciones.**
 >
 > Página web: **[cortalisto.blogspot.com](https://cortalisto.blogspot.com/)**
@@ -391,7 +397,9 @@ Hay 3 ajustes automáticos (color, iluminación y nitidez) y 6 a mano. **Tú eli
 
 Para la mayoría de las tomas basta con un toque suave. Subirlo todo al máximo suele quedar demasiado fuerte.
 
-Esta es la herramienta: cada barra sube o baja la intensidad de un ajuste, y la flecha del lado lo restablece.
+![El editor completo con la ventana de colores abierta](img/editor_completo_colores.jpg)
+
+La ventana de cerca: cada barra sube o baja la intensidad de un ajuste, y la flecha del lado lo restablece.
 
 <img src="img/editor_colores.jpg" width="380" alt="Ventana de colores, con una barra de intensidad para cada ajuste">
 
