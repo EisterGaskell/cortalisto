@@ -385,9 +385,15 @@ You choose with one button, for the whole video or just a piece. With any image 
 
 ### Colors
 
-3 automatic settings and 6 manual ones:
+There are 3 automatic settings (color, lighting and sharpness) and 6 manual ones. **You choose the intensity of each one**: the automatic ones go from 0 to 100%, and the manual ones from -100 to 100%. You can change the whole video or just a piece, and "Reset" puts it back as it was.
 
-![The same take before and after](img/en/colores.jpg)
+![The same take at 0, 40 and 100% intensity](img/en/colores.jpg)
+
+A light touch is enough for most takes. Turning everything up to the maximum usually looks too strong.
+
+This is the tool (in Spanish, like the whole app): each slider raises or lowers the intensity of one setting, and the arrow beside it resets it.
+
+<img src="img/editor_colores.jpg" width="380" alt="Color window, with an intensity slider for each setting">
 
 ### Teleprompter that follows your voice
 

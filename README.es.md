@@ -385,9 +385,15 @@ Se elige con un botón, para todo el video o solo para un trozo. Con cualquier i
 
 ### Colores
 
-3 ajustes automáticos y 6 a mano:
+Hay 3 ajustes automáticos (color, iluminación y nitidez) y 6 a mano. **Tú eliges la intensidad de cada uno**: los automáticos van de 0 a 100 %, y los manuales, de -100 a 100 %. Se puede cambiar todo el video o solo un trozo, y «Restablecer» lo deja como estaba.
 
-![La misma toma antes y después](img/colores.jpg)
+![La misma toma al 0, al 40 y al 100 % de intensidad](img/colores.jpg)
+
+Para la mayoría de las tomas basta con un toque suave. Subirlo todo al máximo suele quedar demasiado fuerte.
+
+Esta es la herramienta: cada barra sube o baja la intensidad de un ajuste, y la flecha del lado lo restablece.
+
+<img src="img/editor_colores.jpg" width="380" alt="Ventana de colores, con una barra de intensidad para cada ajuste">
 
 ### Teleprompter que sigue la voz
 
